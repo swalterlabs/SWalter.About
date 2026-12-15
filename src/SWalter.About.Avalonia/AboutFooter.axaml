@@ -7,6 +7,7 @@
              mc:Ignorable="d" d:DesignWidth="800" d:DesignHeight="450"
              x:DataType="viewModels:AboutViewModelExtended"
              x:Class="SWalter.About.Avalonia.AboutFooter">
+
     <Grid RowDefinitions="1,45" Margin="0,7,0,0">
 
         <Separator Grid.Row="0" />

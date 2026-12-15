@@ -4,15 +4,13 @@
                        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
                        xmlns:about="clr-namespace:SWalter.About.Avalonia"
                        xmlns:windowing="clr-namespace:FluentAvalonia.UI.Windowing;assembly=FluentAvalonia"
-                       xmlns:evilBaschdi="clr-namespace:SWalter.Core.Avalonia.Controls;assembly=SWalter.Core.Avalonia"
-                       mc:Ignorable="d" ShowAsDialog="True"
-                       x:Class="SWalter.About.Avalonia.AboutWindow"
-                       CanResize="False" Title="About" Height="460" Width="530">
+                       xmlns:swalter="clr-namespace:SWalter.Core.Avalonia.Controls;assembly=SWalter.Core.Avalonia" mc:Ignorable="d" ShowAsDialog="True"
+                       x:Class="SWalter.About.Avalonia.AboutWindow" CanResize="False" Title="About" Height="460" Width="530">
 
     <Panel Name="RootPanel">
 
         <!-- ReSharper disable once Xaml.PathError -->
-        <evilBaschdi:TitleBarControl Name="TitleBarControl" />
+        <swalter:TitleBarControl Name="TitleBarControl" />
 
         <Panel Name="MainPanel" Margin="0,30,0,0">
             <Panel Name="ContentPanel" Margin="0,0,0,0">

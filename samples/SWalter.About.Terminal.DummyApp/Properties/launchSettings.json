@@ -5,7 +5,7 @@
           },
         "WSL": {
             "commandName": "WSL2",
-            "distributionName": "AzureLinux-4"
+            "distributionName": "Debian"
           }
       }
   }

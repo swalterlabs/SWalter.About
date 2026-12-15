@@ -56,7 +56,8 @@ public class AboutContent : IAboutContent
                                                     ?.Description,
                              Version = _assembly.GetCustomAttribute<AssemblyInformationalVersionAttribute>()
                                                 ?.InformationalVersion.Split('+').FirstOrDefault(),
-                             Runtime = $"{RuntimeInformation.FrameworkDescription} ({RuntimeInformation.ProcessArchitecture} on {RuntimeInformation.OSArchitecture})".ToLower(),
+                             Runtime = $"{RuntimeInformation.FrameworkDescription} ({RuntimeInformation.ProcessArchitecture} on {RuntimeInformation.OSArchitecture})"
+                                 .ToLowerInvariant(),
                              LogoSourcePath = !string.IsNullOrWhiteSpace(_logoSourcePath) ? _logoSourcePath : string.Empty,
                          };
 

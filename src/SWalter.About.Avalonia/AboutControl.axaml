@@ -9,6 +9,7 @@
              FontFamily="Segeo UI"
              FontSize="14"
              x:Class="SWalter.About.Avalonia.AboutControl">
+
     <Grid Margin="15" RowDefinitions="256,*">
 
         <!-- ReSharper disable once UnusedMember.Global -->

@@ -8,12 +8,12 @@
     <When Condition="$(MSBuildProjectName.EndsWith('.Core'))">
       <ItemGroup>
         <PackageVersion Include="SWalter.Core" Version="2026.11.10.18" />
-        <PackageVersion Include="SWalter.Core.DependencyInjection" Version="2026.11.10.18" />
+        <PackageVersion Include="SWalter.Core.DependencyInjection" Version="2026.12.8.20" />
       </ItemGroup>
     </When>
     <When Condition="$(MSBuildProjectName.EndsWith('.Avalonia'))">
       <ItemGroup>
-        <PackageVersion Include="SWalter.Core.Avalonia" Version="2026.11.10.19" />
+        <PackageVersion Include="SWalter.Core.Avalonia" Version="2026.12.5.19" />
       </ItemGroup>
     </When>
     <When Condition="$(MSBuildProjectName.EndsWith('.Terminal'))">
@@ -25,14 +25,14 @@
     <!-- #region Unit Test Libs -->
     <When Condition="$(MSBuildProjectName.EndsWith('.Tests'))">
       <ItemGroup>
-        <PackageVersion Include="coverlet.collector" Version="10.1.0" />
-        <PackageVersion Include="SWalter.Testing" Version="2026.11.10.17" />
+        <PackageVersion Include="coverlet.collector" Version="10.1.1" />
+        <PackageVersion Include="SWalter.Testing" Version="2026.12.8.20" />
         <PackageVersion Include="AwesomeAssertions.Analyzers" Version="9.0.8" />
-        <PackageVersion Include="Microsoft.NET.Test.Sdk" Version="18.11.0" />
+        <PackageVersion Include="Microsoft.NET.Test.Sdk" Version="18.13.0" />
         <PackageVersion Include="NSubstitute.Analyzers.CSharp" Version="1.0.17" />
-        <PackageVersion Include="xunit.v3" Version="4.0.3" />
-        <PackageVersion Include="xunit.analyzers" Version="2.3.0" />
-        <PackageVersion Include="xunit.runner.visualstudio" Version="4.0.1" />
+        <PackageVersion Include="xunit.v3" Version="4.0.4" />
+        <PackageVersion Include="xunit.analyzers" Version="2.4.0" />
+        <PackageVersion Include="xunit.runner.visualstudio" Version="4.0.2" />
       </ItemGroup>
     </When>
     <!-- #endregion Unit Test Libs -->
