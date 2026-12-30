@@ -13,12 +13,12 @@
     </When>
     <When Condition="$(MSBuildProjectName.EndsWith('.Avalonia'))">
       <ItemGroup>
-        <PackageVersion Include="SWalter.Core.Avalonia" Version="2026.12.15.20" />
+        <PackageVersion Include="SWalter.Core.Avalonia" Version="2026.12.17.18" />
       </ItemGroup>
     </When>
     <When Condition="$(MSBuildProjectName.EndsWith('.Terminal'))">
       <ItemGroup>
-        <PackageVersion Include="Spectre.Console" Version="0.57.2" />
+        <PackageVersion Include="Spectre.Console" Version="0.58.0" />
       </ItemGroup>
     </When>
     <!-- #endregion Project Libs -->
