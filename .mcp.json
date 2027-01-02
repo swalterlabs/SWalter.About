@@ -1,0 +1,15 @@
+{
+    "mcpServers": {
+        "avalonia_devtools": {
+            "type": "stdio",
+            "command": "avdt",
+            "args": [
+                "mcp"
+            ]
+        },
+        "dotnet-mtp-coverage-mcp": {
+            "command": "dotnet-mtp-coverage-mcp",
+            "args": []
+        }
+    }
+}

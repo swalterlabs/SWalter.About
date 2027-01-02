@@ -13,7 +13,7 @@
     </When>
     <When Condition="$(MSBuildProjectName.EndsWith('.Avalonia'))">
       <ItemGroup>
-        <PackageVersion Include="SWalter.Core.Avalonia" Version="2027.1.1.19" />
+        <PackageVersion Include="SWalter.Core.Avalonia" Version="2027.1.2.5" />
       </ItemGroup>
     </When>
     <When Condition="$(MSBuildProjectName.EndsWith('.Terminal'))">
